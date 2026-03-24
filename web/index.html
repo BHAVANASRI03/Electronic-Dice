@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Electronic Dice</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+    button {
+      padding: 20px 40px;
+      font-size: 25px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎲 Electronic Dice</h1>
+
+<button onclick="rollDice()">ROLL</button>
+
+<h2 id="result"></h2>
+
+<script>
+function rollDice() {
+  fetch("http://YOUR_ESP_IP/roll")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("result").innerHTML = "Result: " + data;
+    });
+}
+</script>
+
+</body>
+</html>

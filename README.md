@@ -69,7 +69,3 @@ A button click on the web interface triggers the ESP8266 to generate a random nu
 - Result history storage
 - Voice control
 
----
-
-## 👨‍💻 Author
-Your Name
